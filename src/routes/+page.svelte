@@ -1,6 +1,6 @@
 <script>
 	import { fly } from 'svelte/transition';
-	import { punctuationToChinese, punctuationToEnglish } from '$lib';
+	import { punctuationToChinese, punctuationToEnglish } from '#lib';
 	import CopyIcon from '../components/icons/CopyIcon.svelte';
 	import Footer from '../components/Footer.svelte';
 

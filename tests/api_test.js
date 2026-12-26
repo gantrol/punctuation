@@ -6,7 +6,7 @@ import {
 	baseCaseClaudeResult,
 	MODE_ALL,
 	MODE_CLAUDE
-} from '$lib/testdata.js';
+} from '#lib/testdata.js';
 
 test('baseCaseAllTrueResult', async ({ request }) => {
 	// Replace localhost:5000 with your SvelteKit server address and ensure it's running

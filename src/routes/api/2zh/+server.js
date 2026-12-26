@@ -1,7 +1,8 @@
-import { punctuationToChinese } from '$lib';
-import { json, error } from '@sveltejs/kit';
-import { checkItemsAllTrue, checkItemsClaude, MODE_ALL, MODE_CLAUDE } from '$lib/testdata.js';
+import { punctuationToChinese } from '#lib';
+import { error } from '@sveltejs/kit';
+import { checkItemsAllTrue, checkItemsClaude, MODE_ALL, MODE_CLAUDE } from '#lib/testdata.js';
 
+/** @param {{ request: Request }} event */
 export async function POST({ request }) {
 	const req_json = await request.json();
 	console.log(req_json);
@@ -33,5 +34,5 @@ export async function POST({ request }) {
 
 	const result = punctuationToChinese(text, finalCheckItems);
 
-	return json({ result }, { status: 200 });
+	return Response.json({ result });
 }

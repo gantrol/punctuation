@@ -46,7 +46,7 @@
 	<a
 		class="transition-colors bg-black duration-300 hover:bg-white flex items-center justify-center"
 		href={resolve('/')}
-		use:rotate
+		{@attach rotate}
 	>
 		<CurIcon />
 	</a>
